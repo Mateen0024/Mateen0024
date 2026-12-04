@@ -10,7 +10,7 @@
 
 <h3 align="center"><i>"If I haven't built it yet, it only means I haven't started."</i></h3>
 
-Every business has one process quietly eating its hours. The spreadsheet nobody trusts. The copy-paste between two tools. The task someone repeats by hand every morning. **I find that work and make it disappear.** I build the platform, connect your systems and add AI where it truly pays off, so your team gets its time back and your business grows without hiring for busywork.
+Every business has one process quietly eating its hours. The spreadsheet nobody trusts. The copy-paste between two tools. The task someone repeats by hand every morning. **I find that work and make it disappear.** I build the platform, connect your systems, automate the busywork with bots and scrapers, and add AI where it truly pays off, so your team gets its time back and your business grows without hiring for busywork.
 
 For 5+ years I've shipped 20+ products for startups and growing companies in e-commerce, construction, education and SaaS. I own every project end to end, from the first database table to the final cloud deploy, and I build it like my name is on it. Because it is.
 
@@ -40,7 +40,7 @@ Smart, automated software shouldn't belong only to big companies. I started **Ma
 </table>
 
 <b>AI & Automation</b><br/><br/>
-<img src="https://img.shields.io/badge/OpenAI-8B5CF6?style=for-the-badge&logo=openai&logoColor=white"/> <img src="https://img.shields.io/badge/RAG_%2B_pgvector-3B82F6?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/n8n-FF4D7D?style=for-the-badge&logo=n8n&logoColor=white"/> <img src="https://img.shields.io/badge/Make.com-A855F7?style=for-the-badge&logo=make&logoColor=white"/> <img src="https://img.shields.io/badge/Telegram_Bots-22B8F0?style=for-the-badge&logo=telegram&logoColor=white"/> <img src="https://img.shields.io/badge/Chrome_Extensions-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white"/> <img src="https://img.shields.io/badge/Stripe-6366F1?style=for-the-badge&logo=stripe&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-8B5CF6?style=for-the-badge&logo=openai&logoColor=white"/> <img src="https://img.shields.io/badge/RAG_%2B_pgvector-3B82F6?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/n8n-FF4D7D?style=for-the-badge&logo=n8n&logoColor=white"/> <img src="https://img.shields.io/badge/Make.com-A855F7?style=for-the-badge&logo=make&logoColor=white"/> <img src="https://img.shields.io/badge/Telegram_Bots-22B8F0?style=for-the-badge&logo=telegram&logoColor=white"/> <img src="https://img.shields.io/badge/Web_Scraping-F97316?style=for-the-badge&logo=googlechrome&logoColor=white"/> <img src="https://img.shields.io/badge/Bot_Automation-14B8A6?style=for-the-badge&logo=probot&logoColor=white"/> <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/> <img src="https://img.shields.io/badge/Chrome_Extensions-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white"/> <img src="https://img.shields.io/badge/Stripe-6366F1?style=for-the-badge&logo=stripe&logoColor=white"/>
 
 ### Featured Work
 
